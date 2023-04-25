@@ -26,3 +26,18 @@ autoscaling:
   maxReplicas: 2
   targetCPUUtilizationPercentage: 80
   targetMemoryUtilizationPercentage: 60
+env:
+  CHAINLOG_REPO:
+    type: kv
+    value: "makerdao/chainlog-ui"
+  PYTHONUNBUFFERED:
+    type: kv
+    value: "1"
+  INFURA_KEY:
+    type: parameterStore
+    name: infura-key
+    parameter_name: /staging/chainlog-logger/infura-key
+  GITHUB_TOKEN:
+    type: parameterStore
+    name: infura-key
+    parameter_name: /staging/chainlog-logger/github-token
